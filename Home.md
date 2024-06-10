@@ -1,36 +1,38 @@
 Welcome to the GithubExpert wiki!
 
-Your Collaborative Resource for Ethical Tech and Islamic Knowledge
+### **Your Collaborative Resource for Ethical Tech and Islamic Knowledge**
 
 As-salamu alaykum wa rahmatullahi wa barakatuh (Peace and blessings of Allah be upon you)
 
-We extend a warm welcome to developers, scholars, students, and all those passionate about the intersection of technology and Islamic principles. This wiki is your dedicated platform for exploring the potential of GitHub to foster collaboration, knowledge sharing, and the development of ethical technology solutions that align with Islamic values.
+We extend a warm welcome to developers, scholars, students, and all those passionate about the intersection of technology and Islamicity principles. This wiki is your dedicated platform for exploring the potential of GitHub to foster collaboration, knowledge sharing, and the development of ethical technology solutions that align with Islamic values.
 
-Why GitHub Expertise Matters in the Islamic Context:
+Why GitHub Expertise Matters in the Islamicity Context:
 
-GitHub offers a powerful toolkit for the Islamic community to:
+GitHub offers a powerful toolkit for the Islamicity community to:
 
-Preserve and Disseminate Islamic Knowledge: Collaborate on digital libraries, translations of classical texts, and educational resources to ensure the accessibility and preservation of Islamic scholarship.
-Develop Ethical Tech Solutions: Build applications and tools that address the unique needs of the Muslim community, such as prayer time reminders, halal food guides, and platforms for Islamic learning.
-Foster Collaboration and Innovation: Connect with a global network of Muslim developers, scholars, and thinkers to exchange ideas, solve problems, and drive innovation in technology for the betterment of society.
-Promote Transparency and Accountability: Utilize open-source principles to ensure ethical practices in technology development and promote transparency in algorithms and data usage.
+* Preserve and Disseminate Islamic Knowledge: Collaborate on digital libraries, translations of classical texts, and educational resources to ensure the accessibility and preservation of Islamic scholarship.
+* Develop Ethical Tech Solutions: Build applications and tools that address the unique needs of the Muslim community, such as prayer time reminders, halal food guides, and platforms for Islamic learning.
+* Foster Collaboration and Innovation: Connect with a global network of Muslim developers, scholars, and thinkers to exchange ideas, solve problems, and drive innovation in technology for the betterment of society.
+* Promote Transparency and Accountability: Utilize open-source principles to ensure ethical practices in technology development and promote transparency in algorithms and data usage.
+
 What You'll Find Here:
 
-Guidance on Islamic Ethics in Tech: Explore discussions on ethical considerations in artificial intelligence, data privacy, and the responsible use of technology.
-Tutorials and Resources: Learn how to utilize GitHub for projects related to Islamic studies, education, and community development.
-Examples of Successful Projects: Discover inspiring case studies of Islamic organizations and individuals leveraging GitHub for positive impact.
-Community Forum: Connect with fellow Muslims in the tech space to share knowledge, seek advice, and collaborate on meaningful projects.
+* Guidance on Islamicity Ethics in Tech: Explore discussions on ethical considerations in artificial intelligence, data privacy, and the responsible use of technology.
+* Tutorials and Resources: Learn how to utilize GitHub for projects related to Islamic studies, education, and community development.
+* Examples of Successful Projects: Discover inspiring case studies of Islamic organizations and individuals leveraging GitHub for positive impact.
+* Community Forum: Connect with fellow Muslims in the tech space to share knowledge, seek advice, and collaborate on meaningful projects.
+
 Who This Wiki is For:
 
-Muslim Developers: Programmers, designers, and engineers seeking to align their work with Islamic principles.
-Islamic Scholars and Educators: Individuals passionate about utilizing technology to advance Islamic scholarship and education.
-Community Leaders: Those looking to leverage technology for the benefit of their communities.
-Students and Researchers: Anyone interested in exploring the intersection of technology and Islam.
-A Word from Experts:
+* Muslim Developers: Programmers, designers, and engineers seeking to align their work with Islamic principles.
+* Islamic Scholars and Educators: Individuals passionate about utilizing technology to advance Islamic scholarship and education.
+* Community Leaders: Those looking to leverage technology for the benefit of their communities.
+* Students and Researchers: Anyone interested in exploring the intersection of technology and Islam.
+* A Word from Experts:
 
 "Technology, when guided by Islamic ethics, can be a powerful tool for social good, empowering communities and advancing knowledge. This wiki is a testament to that potential." – [Quote from a prominent Islamic scholar or tech leader]
 
-Let's Build Together!
+**Let's Build Together!**
 
 We invite you to actively participate in this wiki. Share your knowledge, contribute to projects, and engage in respectful dialogue. Together, we can create a vibrant online community where technology and Islamic values converge for the betterment of humanity.
 
